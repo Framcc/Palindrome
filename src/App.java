@@ -1,9 +1,10 @@
 public class App {
     public static void main(String[] args) throws Exception {
+        //Test cases
         String palindrome = "racecar";
         String notPalindrome = "wrong";
         String[] palindromeArray = {"racecar", "wow", "bob"};
-        String [] notPalindromeArray = {"wrong", "wow", "bob"};
+        String[] notPalindromeArray = {"wrong", "wow", "bob"};
 
         System.out.println(isPalindrome(palindrome));
         System.out.println(isPalindrome(notPalindrome));
